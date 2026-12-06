@@ -31,8 +31,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/heathcliff26/turbo-clicker
-        tag: v0.6.0
-        commit: a3ed3a9e8d7a0fe82b546187707a1716c934ab15
+        tag: v0.6.1
+        commit: 6f1d6cc7704c274d787273aca6b657dfb83f21b5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
